@@ -9,6 +9,8 @@
 
 ---
 
+由[岚叔（Lanshu / cclank）](https://lanshuagent.com/)维护。想让 Agent 读自己的订阅源，可以对照 [OPML 实作笔记](https://lanshuagent.com/essays/x-2059634551157350600/) 和[示例文件](user_sources.opml.example)，先接入一个公开的 RSS 或 Atom 地址。更多[Agent 实战笔记](https://lanshuagent.com/agent/)。
+
 ## ✨ 核心特性
 
 - **🌍 全网多源聚合**：一站式覆盖跨越硅谷科技、中国创投、开源社区、金融市场、国际新闻以及顶级 AI 播客/硬核推文的 **44+ 个高价值信源**。
